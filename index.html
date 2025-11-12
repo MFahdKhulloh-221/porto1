@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <!-- Basic -->
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <!-- Mobile Metas -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+
+
+    <title>NPCfood</title>
+
+    <link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" />
+    <link href="https://fonts.googleapis.com/css?family=Poppins:400,600,700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/css/nice-select.min.css" integrity="sha256-mLBIhmBvigTFWPSCtvdu6a76T+3Xyt+K571hupeFLg4=" crossorigin="anonymous" />
+    <!-- slidck slider -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.css" integrity="sha256-UK1EiopXIL+KVhfbFa8xrmAWPeBjMVdvYMYkTAEv/HI=" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick-theme.min.css.map" integrity="undefined" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+
+    <link href="css/style.css" rel="stylesheet" />
+    <link href="css/responsive.css" rel="stylesheet" />
+    <link rel="stylesheet" href="css/spin.css">
+    
+  </head>
+
+  <body>
+    <div class="hero_area">
+      <!-- header section strats -->
+      <header class="header_section">
+        <div class="container-fluid">
+          <nav class="navbar navbar-expand-lg custom_nav-container">
+            <a class="navbar-brand" href="index.html">
+              <span> Npcfood. </span>
+            </a>
+            <div class="" id="">
+              <div class="User_option">
+                <a href="">
+                  <i class="fa fa-user" aria-hidden="true"></i>
+                  <span>Login</span>
+                </a>
+                <form class="form-inline">
+                  <input type="search" placeholder="Search" />
+                  <button class="btn nav_search-btn" type="submit">
+                    <i class="fa fa-search" aria-hidden="true"></i>
+                  </button>
+                </form>
+              </div>
+              <div class="custom_menu-btn">
+                <button onclick="openNav()">
+                  <img src="images/menu.png" alt="" />
+                </button>
+              </div>
+              <div id="myNav" class="overlay">
+                <div class="overlay-content">
+                  <a href="#home">Home</a>
+                  <a href="#popularMenu">Menu Populer</a>
+                  <a href="#getap">Get App</a>
+                  <a href="#about">About Us</a>
+                </div>
+              </div>
+            </div>
+          </nav>
+        </div>
+      </header>
+      <!-- end header section -->
+
+      <!-- slider section -->
+      <section id="home" class="slider_section">
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-10 mx-auto">
+              <div class="detail-box">
+                <h1>Cari Restoran sesuai Seleramu!</h1>
+                <p>Cari tempat makan sesuai seleramu hari ini</p>
+              </div>
+              <div class="find_container">
+                <div class="container">
+                  <div class="row">
+                    <div class="col">
+                      <form>
+                        <div class="form-row">
+                          <div class="form-group col-lg-5">
+                            <input type="text" class="form-control" id="inputHotel" placeholder="Cari Restaurant" />
+                          </div>
+                          <div class="form-group col-lg-3">
+                            <input type="text" class="form-control" id="inputLocation" placeholder="All Locations" />
+                            <span class="location_icon">
+                              <i class="fa fa-map-marker" aria-hidden="true"></i>
+                            </span>
+                          </div>
+                          <div class="form-group col-lg-3">
+                            <div class="btn-box">
+                              <button type="submit" class="btn">Search</button>
+                            </div>
+                          </div>
+                        </div>
+                      </form>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slider_container">
+          <div class="item">
+            <div class="img-box">
+              <img src="images/ssoto.png" alt="" />
+            </div>
+          </div>
+          <div class="item">
+            <div class="img-box">
+              <img src="images/sego.png" alt="" />
+            </div>
+          </div>
+          <div class="item">
+            <div class="img-box">
+              <img src="images/Peprek.png" alt="" />
+            </div>
+          </div>
+          <div class="item">
+            <div class="img-box">
+              <img src="images/miay.png" alt="" />
+            </div>
+          </div>
+          <div class="item">
+            <div class="img-box">
+              <img src="images/bali.png" alt="" />
+            </div>
+          </div>
+          <div class="item">
+            <div class="img-box">
+              <img src="images/pecel.png" alt="" />
+            </div>
+          </div>
+          <div class="item">
+            <div class="img-box">
+              <img src="images/dubur.png" alt="" />
+            </div>
+          </div>
+          <div class="item">
+            <div class="img-box">
+              <img src="images/maya.png" alt="" />
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- end slider section -->
+    </div>
+
+    <!-- resep section -->
+
+    <section  data-aos="fade-down" data-aos-duration="100000" id="popularMenu" class="resep_section layout_padding-top">
+      <div class="container">
+        <div class="heading_container heading_center">
+          <h2>Menu Populer</h2>
+        </div>
+        <div class="row">
+          <div class="col-sm-6 col-md-4 mx-auto">
+            <div class="box">
+              <div class="img-box">
+                <img src="images/r1.jpg" class="box-img" alt="" />
+              </div>
+              <div class="detail-box">
+                <h4>Sarapan</h4>
+                <a href="">
+                  <i class="fa fa-arrow-right" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-md-4 mx-auto">
+            <div class="box">
+              <div class="img-box">
+                <img src="images/r2.jpg" class="box-img" alt="" />
+              </div>
+              <div class="detail-box">
+                <h4>Makan Siang</h4>
+                <a href="">
+                  <i class="fa fa-arrow-right" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-md-4 mx-auto">
+            <div class="box">
+              <div class="img-box">
+                <img src="images/r3.jpg" class="box-img" alt="" />
+              </div>
+              <div class="detail-box">
+                <h4>Makan Malam</h4>
+                <a href="">
+                  <i class="fa fa-arrow-right" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="btn-box">
+          <a href=""> Order Now </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- end recipe section -->
+
+    <!-- app section -->
+
+    <section  id="getap" class="app_section">
+      <div class="container">
+        <div class="col-md-9 mx-auto">
+          <div class="row">
+            <div class="col-md-7 col-lg-8">
+              <div class="detail-box">
+                <h2>
+                  <span> Get the</span> <br />
+                  Npcfood.App
+                </h2>
+                <p>Download Npcfood. Sekarang juga! dan dapatkan pengalaman pencarian reestoran dan makanan favoritmu jadi lebih mudah.</p>
+                <div class="app_btn_box">
+                  <a href="" class="mr-1">
+                    <img src="images/google_play.png" class="box-img" alt="" />
+                  </a>
+                  <a href="">
+                    <img src="images/app_store.png" class="box-img" alt="" />
+                  </a>
+                </div>
+                <a href="" class="download_btn"> Download Now </a>
+              </div>
+            </div>
+            <div class="col-md-5 col-lg-4">
+              <div class="img-box">
+                <img src="images/mobile.png" class="box-img" alt="" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- end app section -->
+
+    <!-- about section -->
+
+    <section id="about" class="about_section layout_padding">
+      <div class="container">
+        <div class="col-md-11 col-lg-10 mx-auto">
+          <div class="heading_container heading_center">
+            <h2>About Us</h2>
+          </div>
+          <div class="box">
+            <div class="col-md-7 mx-auto">
+              <div class="img-box">
+                <img src="images/about-img.jpg" class="box-img" alt="" />
+              </div>
+            </div>
+            <div class="detail-box">
+              <p>
+                Selamat datang di aplikasi kami, solusi tepat untuk mencari restoran dan makanan yang sesuai dengan selera Anda! Di tengah perkembangan teknologi yang pesat, kami memahami pentingnya kemudahan dalam menemukan tempat makan yang ideal. Aplikasi ini dirancang untuk membantu Anda menjelajahi berbagai pilihan restoran dengan cepat dan efisien.
+              </p>
+              <a href="">
+                <i class="fa fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- end about section -->
+
+    <!-- news section -->
+
+    <section class="news_section">
+      <div class="container">
+        <div class="heading_container heading_center">
+          <h2>Latest News</h2>
+        </div>
+        <div class="row">
+          <div class="col-md-6">
+            <div class="box">
+              <div class="img-box">
+                <img src="images/n1.jpg" class="box-img" alt="" />
+              </div>
+              <div class="detail-box">
+                <h4>Makanan Sehat Enak</h4>
+                <p>Ini dia beberapa rekomendasi makanan sehat dan enak yang bisa Anda coba. Nikmati hidangan yang lezat sekaligus memberikan manfaat bagi kesehatan tubuh Anda</p>
+                <a href="">
+                  <i class="fa fa-arrow-right" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="box">
+              <div class="img-box">
+                <img src="images/n2.jpg" class="box-img" alt="" />
+              </div>
+              <div class="detail-box">
+                <h4>Rekomendasi Sarapan</h4>
+                <p>"Ini dia pilihan makanan sehat dan enak yang patut dicoba. Ciptakan momen istimewa dengan hidangan yang lezat dan menyehatkan bagi tubuh Anda."                </p>
+                <a href="">
+                  <i class="fa fa-arrow-right" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPIN SECTION -->
+      
+      <!-- Pop-up Spin Wheel -->
+      
+      <div class="spin_wrapper">
+        <button id="open-spin-btn">Open Spin Wheel</button>
+        
+        <!-- Pop-up Spin Wheel -->
+        <div id="spin_the_wheel" class="popup">
+            <canvas id="wheel" width="800" height="800"></canvas>
+            <div id="spin">SPIN</div>
+            <span class="close" id="close-popup">&times;</span> <!-- Tombol tutup pop-up -->
+        </div>
+    </div>
+  
+
+    <div class="footer_container">
+      <!-- info section -->
+      <section class="info_section">
+        <div class="container">
+          
+          <div class="info_links">
+            <ul>
+              <li class="active">
+                <a href="#home"> Home </a>
+              </li>
+              <li>
+                <a href="#about"> About </a>
+              </li>
+              <li>
+                <a class="" href="#popularMenu"> Menu </a>
+              </li>
+              <li>
+                <a class="" href="#getap"> GetApp </a>
+              </li>
+              <li>
+                <a class="" href="#blog"> Blog </a>
+              </li>
+              
+            </ul>
+          </div>
+         
+        </div>
+      </section>
+      <!-- end info_section -->
+
+      <!-- footer section -->
+      <footer class="footer_section">
+        <div class="container">
+          <p>
+            &copy; <span id="displayYear"></span></a><br />
+          </p>
+        </div>
+      </footer>
+      <!-- footer section -->
+    </div>
+  
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.js"></script>
+    <script src="js/custom.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.9.1/chart.min.js"></script>
+    <!-- Chart JS Plugin for displaying text over chart -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/chartjs-plugin-datalabels/2.1.0/chartjs-plugin-datalabels.min.js"></script>
+    <!-- Script -->
+    <script src="js/spin.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+
+    
+  </body>
+</html>
